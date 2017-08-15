@@ -4,3 +4,4 @@
 
 - [PHP memory_limit](requirement.php.memory_limit)
 - [File permissions](requirement.file-permissions)
+- [Syncing](syncing)
