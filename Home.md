@@ -2,6 +2,6 @@
 
 ### Requirements
 
-- [PHP memory_limit](requirement.php.memory_limit)
-- [File permissions](requirement.file-permissions)
+- [PHP memory_limit](PHP-memory-limit)
+- [File permissions](File-permissions)
 - [Syncing](syncing)
