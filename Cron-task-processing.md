@@ -1,5 +1,3 @@
-# Cron task processing
-
 Bazaar offers the ability to offload the processing of extension actions in the background. Instead of firing the action immediately, a task is scheduled to be processed by a cronjob. Most hosting environment, even shared ones, allow you to configure a cronjob.
 
 Behind the scenes Bazaar uses [Laravel task scheduling](https://laravel.com/docs/5.1/scheduling) by using the flagrow/console package. As such there is only one cron schedule you need to configure:
