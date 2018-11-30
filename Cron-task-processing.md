@@ -9,7 +9,7 @@ Go into the extension settings modal and enable the "use crons for task processi
 Behind the scenes Bazaar uses [Laravel task scheduling](https://laravel.com/docs/5.1/scheduling) by using the flagrow/console package. As such there is only one cron schedule you need to configure:
 
 ```bash
-* * * * * php /<path/to/flarum>/vendor/bin/flagrow schedule:run >> /dev/null 2>&1
+* * * * * php /<path/to/flarum>/flarum schedule:run >> /dev/null 2>&1
 ```
 
 This will fire any pending background tasks. Now simply go into your admin panel and start installing, uninstalling and updating extensions. Please note that your Forum might be intermittently unavailable when the task finishes, this is caused by the vendor folder being replaced by the temporary installation folder vendor2.
